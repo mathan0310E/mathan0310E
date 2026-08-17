@@ -1,93 +1,163 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Mathan%20Kumar&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20%7C%20AI%20Engineer%20%7C%20Developer&descAlignY=58&descSize=18"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+AI-Powered+Projects;Learning+Artificial+Intelligence;Exploring+Data+Science;Building+Real-World+Solutions;Turning+Ideas+Into+Projects" alt="Typing SVG" /><br/><br/>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=240&amp;section=header&amp;text=Mathan%20Kumar&amp;fontSize=52&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=AI%20%7C%20DATA%20SCIENCE%20%7C%20BUILDING%20THE%20FUTURE&amp;descAlignY=60&amp;descSize=16" width="100%"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Hello%2C+I%27m+Mathan+Kumar+%F0%9F%91%8B;AI+%26amp%3B+Data+Science+Student;Turning+Ideas+Into+Intelligent+Systems;Building+%7C+Learning+%7C+Experimenting;One+Project+At+A+Time+%F0%9F%9A%80" alt="Typing SVG"/><br/><img src="https://img.shields.io/badge/AI%20%26amp%3B%20DATA%20SCIENCE-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI%20ENGINEERING-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/INDIA-4C1D95?style=for-the-badge"/><br/><br/>
 
-<img src="https://img.shields.io/badge/EDUCATION-B.Tech%20AI%20%26%20Data%20Science-6D28D9?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FOCUS-Artificial%20Intelligence-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/BASED%20IN-India-4C1D95?style=for-the-badge"/><br/><br/>
-
-<a href="https://www.linkedin.com/in/mathan-kumar-s-762515328">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://github.com/mathan0310E">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
+</a><a href="https://www.linkedin.com/in/mathan-kumar-s-762515328">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/>
 </a><a href="mailto:mathankumar3041@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a><a href="https://github.com/mathan0310E">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/>
 </a></div>---
 
-👨‍💻 About Me
+🧠 Who Am I?
 
-name: Mathan Kumar
-education: B.Tech Artificial Intelligence and Data Science
-role: AI & Data Science Student | Developer
-location: India
+┌──────────────────────────────────────────────────────────────┐
+│                                                              │
+│                     MATHAN KUMAR                             │
+│                                                              │
+│       B.Tech Artificial Intelligence and Data Science        │
+│                                                              │
+│       Student → Developer → AI Engineer in Progress          │
+│                                                              │
+└──────────────────────────────────────────────────────────────┘
 
-focus:
-  - Artificial Intelligence
-  - Data Science
-  - AI Engineering
-  - Full-Stack Development
+I am a B.Tech Artificial Intelligence and Data Science student who enjoys turning ideas into real technology.
 
-currently_learning:
-  - Machine Learning
-  - Deep Learning
-  - Generative AI
-  - Data Structures & Algorithms
-  - AI Agents
+I don't want to just learn how systems work.
 
-mindset:
-  Learn → Build → Share → Improve
+I want to build the systems.
 
-I am a B.Tech Artificial Intelligence and Data Science student passionate about building practical technology solutions.
+From AI-powered applications to automation, cybersecurity and intelligent college solutions, I enjoy experimenting with technologies that can solve problems in the real world.
 
-I enjoy turning ideas into real-world applications using AI, automation, data, and modern software development technologies.
-
-My goal is to continuously learn, build impactful projects, participate in hackathons, and grow as an AI Engineer.
+Think → Explore → Build → Break → Debug → Improve → Repeat
 
 ---
 
-🛠️ Tech Stack
+🌌 My Digital Workshop
 
-Programming Languages
+«Welcome to my corner of GitHub — where ideas become experiments, experiments become projects, and projects become experience.»
+
+developer:
+  name: Mathan Kumar
+  role: AI & Data Science Student
+  location: India
+
+interests:
+  - Artificial Intelligence
+  - Machine Learning
+  - Deep Learning
+  - Generative AI
+  - AI Agents
+  - Data Science
+  - Cybersecurity
+  - Automation
+  - Full-Stack Development
+
+philosophy:
+  - Learn by building
+  - Experiment fearlessly
+  - Solve real problems
+  - Keep improving
+
+mission:
+  "Build technology that is useful, intelligent and meaningful."
+
+---
+
+⚡ What I Build
+
+<div align="center">🧠 AI| 🛡️ Security| 📊 Data| ⚙️ Automation
+Intelligent Systems| Threat Detection| Analytics| AI Workflows
+Machine Learning| Web Security| Visualization| n8n
+AI Agents| Malware Analysis| Data Processing| Smart Systems
+
+</div>---
+
+🛠️ Technology Universe
+
+💻 Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css"/>
-</p>AI / Machine Learning
+</p>🧠 AI and Machine Learning
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch"/>
-</p>Frontend
+</p>🎨 Frontend
 
 <p>
 <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind"/>
-</p>Backend & Database
+</p>⚙️ Backend and Databases
 
 <p>
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase"/>
-</p>Tools & Platforms
+</p>🔧 Tools
 
 <p>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker"/>
 </p>---
 
-🚀 Featured Projects
+🚀 Projects From My Lab
 
 🛡️ CyberGuard AI
 
-AI-Powered Malware Detection Platform
+"AI-Powered Malware Detection Platform"
 
-A defensive cybersecurity platform designed to analyze websites and identify potential malware, phishing, suspicious JavaScript, malicious redirects, hidden iframes, credential harvesting, and other security indicators.
+«What if a website could be investigated like a digital crime scene?»
 
-Tech Stack:
+CyberGuard AI is a defensive cybersecurity platform designed to analyze websites and identify suspicious behavior.
 
-"Next.js" "React" "TypeScript" "Tailwind CSS" "Node.js" "Express.js" "Firebase" "Playwright" "OpenRouter AI"
+It explores signals such as:
+
+Suspicious JavaScript
+       ↓
+Hidden Iframes
+       ↓
+Malicious Redirects
+       ↓
+Credential Harvesting
+       ↓
+Phishing Indicators
+       ↓
+Threat Intelligence
+       ↓
+AI-Powered Explanation
+
+Tech Stack
+
+"Next.js" "React" "TypeScript" "Tailwind CSS"
+"Node.js" "Express.js" "Firebase" "Playwright" "OpenRouter AI"
 
 ---
 
 📊 AttendTrack
 
-Intelligent College Attendance & Department Operations Platform
+"Intelligent College Attendance and Operations"
 
-A smart attendance and department-management system designed to reduce faculty workload through attendance processing, analysis, faculty availability management, substitute recommendations, notifications, and role-based reporting.
+«Turn attendance data into useful decisions.»
 
-Tech Stack:
+AttendTrack is designed to reduce repetitive work for faculty and provide intelligent department-level insights.
+
+The concept includes:
+
+Attendance
+    ↓
+Data Extraction
+    ↓
+Validation
+    ↓
+Analytics
+    ↓
+Alerts
+    ↓
+Reports
+    ↓
+Better Decisions
+
+The larger vision is to connect attendance, faculty availability, substitute management, notifications and analytics into one intelligent platform.
+
+Tech Stack
 
 "React" "TypeScript" "Node.js" "Firebase" "Supabase" "n8n" "AI"
 
@@ -95,93 +165,174 @@ Tech Stack:
 
 📄 AI Resume ATS Analyzer
 
-AI-Powered Resume Analysis System
+"Resume Intelligence System"
 
-An application that analyzes resumes and provides ATS-focused insights to help improve resume quality, keyword matching, and job compatibility.
+«Your resume is data. Let's make that data work harder.»
 
-Tech Stack:
+An AI-powered project designed to analyze resumes and provide ATS-oriented insights such as keyword relevance, structure and job compatibility.
+
+Tech Stack
 
 "Node.js" "Express.js" "MongoDB" "JavaScript" "AI"
 
 ---
 
-📈 My Learning Journey
+🧪 The Experimental Lab
 
-Education
-    ↓
-Programming
-    ↓
-Data Structures & Algorithms
-    ↓
-Artificial Intelligence
-    ↓
-Machine Learning
-    ↓
-Deep Learning
-    ↓
-Generative AI
-    ↓
-AI Agents
-    ↓
-Real-World Projects
-    ↓
-Professional Growth
+Not every idea starts as a polished product.
+
+Some begin as:
+
+"What if...?"
+
+Then become:
+
+Prototype
+   ↓
+Experiment
+   ↓
+Bug
+   ↓
+Debugging
+   ↓
+Version 2
+   ↓
+Better Idea
+
+🔬 Things I'm Exploring
+
+- 🤖 Generative AI
+- 🧠 AI Agents
+- 🔗 Agentic Workflows
+- 🛡️ AI Cybersecurity
+- 📊 Data Science
+- 🕸️ Intelligent Web Applications
+- ⚙️ Workflow Automation
+- ☁️ Cloud Technologies
+- 🚀 Hackathon Projects
+
+---
+
+🗺️ My Learning Map
+
+                    MATHAN'S JOURNEY
+                           │
+                           ▼
+                    🎓 EDUCATION
+                           │
+                           ▼
+                    💻 PROGRAMMING
+                           │
+                           ▼
+                 🧩 DATA STRUCTURES
+                           │
+                           ▼
+                    📊 DATA SCIENCE
+                           │
+                           ▼
+                🤖 MACHINE LEARNING
+                           │
+                           ▼
+                  🧠 DEEP LEARNING
+                           │
+                           ▼
+                  ✨ GENERATIVE AI
+                           │
+                           ▼
+                     🧑‍💻 AI AGENTS
+                           │
+                           ▼
+                  🚀 REAL PROJECTS
+                           │
+                           ▼
+                  🌍 REAL-WORLD IMPACT
 
 «Learn → Build → Share → Improve»
 
 ---
 
-🔭 Current Focus
+🎯 Current Mission
 
-learning:
+currently_learning:
   - Python
-  - Data Structures & Algorithms
+  - Data Structures and Algorithms
   - Machine Learning
   - Deep Learning
   - Generative AI
   - AI Agents
 
-building:
+currently_building:
   - AI-powered applications
-  - Intelligent college management systems
-  - Cybersecurity AI solutions
+  - Cybersecurity solutions
+  - Intelligent college systems
+  - Automation workflows
 
-exploring:
+currently_exploring:
   - Agentic AI
-  - Automation
-  - Cloud Technologies
-  - Full-Stack AI Applications
+  - LLM applications
+  - AI automation
+  - Cloud technologies
   - Hackathons
 
-goal:
+long_term_goal:
   - Become a strong AI Engineer
-  - Build impactful real-world AI products
-  - Continuously improve technical skills
+  - Build meaningful AI products
+  - Solve real-world problems with technology
 
 ---
 
-💻 GitHub
+💭 Developer Philosophy
+
+I don't chase every technology.
+
+I chase problems.
+
+If a problem is interesting,
+I learn the technology required to solve it.
+
+If the solution fails,
+I debug it.
+
+If it works,
+I improve it.
+
+If it becomes useful,
+I share it.
+
+That is how I want to grow.
+
+---
+
+📈 GitHub Journey
 
 <div align="center"><a href="https://github.com/mathan0310E">
-<img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore%20My%20Repositories-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
 </a><br/><br/>
 
-<img src="https://img.shields.io/badge/Always-Learning-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Always-Building-A855F7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Always-Growing-6D28D9?style=for-the-badge"/></div>---
+<img src="https://img.shields.io/badge/ALWAYS-LEARNING-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ALWAYS-BUILDING-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ALWAYS-EXPERIMENTING-A855F7?style=for-the-badge"/></div>---
 
-🤝 Connect With Me
+🤝 Let's Connect
 
-<div align="center"><a href="https://www.linkedin.com/in/mathan-kumar-s-762515328">
-<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<div align="center">Have an idea?
+
+Have a project?
+
+Want to build something?
+
+Let's create it. 🚀
+
+<br/><a href="https://www.linkedin.com/in/mathan-kumar-s-762515328">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/>
 </a><a href="mailto:mathankumar3041@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Send%20Me%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gmail-Say%20Hello-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/>
 </a><a href="https://github.com/mathan0310E">
-<img src="https://img.shields.io/badge/GitHub-Follow%20My%20Journey-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Code-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
 </a></div>---
 
-<div align="center">🚀 Keep Building. Keep Learning. Keep Growing.
+<div align="center">🚀 One Idea. One Project. One Step Forward.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Code+%7C+Learn+%7C+Build+%7C+Grow;One+Project+At+A+Time+%F0%9F%9A%80;Turning+Ideas+Into+Reality+%E2%9C%A8;Building+The+Future+With+AI" alt="Footer Animation"/><br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=750&amp;lines=Code+%7C+Learn+%7C+Build+%7C+Grow;Turning+Ideas+Into+Reality+%F0%9F%9A%80;Building+With+AI+%F0%9F%A4%96;The+Best+Project+Is+The+Next+One+%E2%9C%A8" alt="Footer Animation"/><br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=6,11,20&amp;height=120&amp;section=footer" width="100%"/></div>
